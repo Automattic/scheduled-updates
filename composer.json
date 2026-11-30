@@ -6,8 +6,8 @@
 	"require": {
 		"php": ">=7.4",
 		"automattic/jetpack-status": "^7.1.2",
-		"automattic/jetpack-sync": "^5.7.1",
-		"automattic/jetpack-plans": "^0.16.1",
+		"automattic/jetpack-sync": "^5.7.2-alpha",
+		"automattic/jetpack-plans": "^0.16.2-alpha",
 		"automattic/jetpack-constants": "^4.0.1",
 		"automattic/jetpack-connection": "^9.19.1-alpha"
 	},
@@ -43,11 +43,6 @@
 		"textdomain": "jetpack-scheduled-updates",
 		"version-constants": {
 			"::PACKAGE_VERSION": "src/class-scheduled-updates.php"
-		}
-	},
-	"config": {
-		"allow-plugins": {
-			"roots/wordpress-core-installer": true
 		}
 	}
 }
